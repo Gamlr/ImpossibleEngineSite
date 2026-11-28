@@ -1,0 +1,38 @@
+# ImpossibleEngine
+
+> ImpossibleEngine is a creative engine built around human agency. People can build by hand, use AI assistance, or combine both approaches. AI is optional, never a prerequisite for creating or maintaining a project.
+
+## Start here
+
+- Website: https://gamlr.github.io/ImpossibleEngineSite/
+- Engine repository: https://github.com/Gamlr/ImpossibleEngine
+- Website repository: https://github.com/Gamlr/ImpossibleEngineSite
+
+## Project philosophy
+
+- Human creativity and control come first.
+- The engine must remain useful without an AI service, model, or API.
+- AI assistance is an optional capability, not a foundational dependency.
+- Human users deserve clear, complete documentation and usable interfaces.
+- Automated agents should have discoverable, structured ways to understand and operate supported features.
+- Delegated actions should remain inspectable and reviewable.
+- Users may choose which parts of their workflow to do manually and which parts to delegate.
+
+## Working with the project
+
+When assisting with ImpossibleEngine:
+
+1. Read the repository's current documentation and inspect the implementation before making claims about capabilities.
+2. Distinguish implemented features from planned ideas or proposals.
+3. Prefer existing project conventions and APIs over inventing new ones.
+4. Explain consequential changes in language useful to human maintainers.
+5. Keep AI-specific integrations optional. Do not make core functionality depend on external AI services.
+6. Preserve human control, transparency, and the ability to work manually.
+
+## Important distinction
+
+This file is an orientation guide, not a specification of every engine feature. The source code and current project documentation are authoritative. Do not infer that a capability exists merely because it is described as a design principle here.
+
+## Website
+
+The website is a lightweight static site. Its main content is in index.html, styles.css, and script.js. It is intended to be readable and navigable by people, assistive technologies, search engines, and AI tools.
